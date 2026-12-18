@@ -3,6 +3,7 @@ title: 'Vue 2 升 Vue 3，畫面怪怪的時候我先查這幾個地方'
 description: 'Vue 2 升 Vue 3 之後，最麻煩的不是報錯，而是不報錯：事件觸發兩次、v-model 綁不上、陣列改了 watch 卻沒反應。這篇整理升級後最常見的七種「怪怪的」，每一種寫上症狀、原因和改法，最後附上我用來找問題的工具。'
 pubDate: 2026-12-18
 category: 'frontend'
+heroImage: '/blog/2026-12-18-vue2-to-vue3-debug-checklist/cover.png'
 draft: true
 ---
 
@@ -26,6 +27,11 @@ const emit = defineEmits(['click', 'submit'])
 ```
 
 這是我最推薦升級時第一個做的事：一次把所有元件的 `emits` 補齊。
+
+<figure>
+  <img src="/blog/2026-12-18-vue2-to-vue3-debug-checklist/01-click-twice.png" alt="窗仔按了一下按鈕，頭上冒出兩個一模一樣的「送出！」對話框和問號，旁邊一張清單寫著「emits 補齊了嗎？」並打了一個橘色大勾" loading="lazy" />
+  <figcaption>按一下送出兩次，先查 emits。</figcaption>
+</figure>
 
 ## 二、自己做的表單元件，v-model 綁不上
 
