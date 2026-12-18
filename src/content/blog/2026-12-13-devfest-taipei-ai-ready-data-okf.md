@@ -1,6 +1,6 @@
 ---
-title: 'AI 不是笨，是資料沒準備好：用 OKF 打通 AI Ready Data 與 Agent｜DevFest Taipei 2026 筆記'
-description: 'DevFest Taipei 2026，Shawn Ho 用金融業的五個「卡到陰」現場，說明 Agent 答錯常常不是模型的問題，而是資料沒有變成 AI 讀得懂、信得過的形式。整理 Open Knowledge Format（OKF）的三代演進、三次翻轉，BigQuery 上的 Before／After Demo，以及 okf-generate／okf-consume 兩個官方 Skill。'
+title: '聽得很吃力，但我非去不可：AI 不是笨，是資料沒準備好｜DevFest Taipei 2026 筆記'
+description: '一個前端工程師去聽資料工程的議程，很多地方聽不太懂，但當時我正派駐在金融業的專案，這場「以金融業為例」我非聽不可。DevFest Taipei 2026，Shawn Ho 用金融業的五個「卡到陰」現場，說明 Agent 答錯常常不是模型的問題，而是資料沒有變成 AI 讀得懂、信得過的形式。整理 Open Knowledge Format（OKF）的三代演進、三次翻轉，BigQuery 上的 Before／After Demo，以及 okf-generate／okf-consume 兩個官方 Skill。'
 pubDate: 2026-12-13
 category: 'events'
 heroImage: '/blog/2026-12-13-devfest-taipei-ai-ready-data-okf/cover.png'
@@ -15,6 +15,16 @@ draft: false
 > - [官方議程表](https://devfest-taipei.gdg.tw/2026/#program)
 >
 > 內容來源是我現場的筆記和拍的投影片，文中是我聽完後的整理與轉述，不是講者原話。理解有偏差的話是我的問題，不是講者的。
+
+## 為什麼我會選這場
+
+老實說，這是我今天聽得最吃力的一場。BigQuery、知識圖譜、資料血緣，很多都不是我寫前端每天會碰到的東西，現場好幾段我只能先抄下來，回家再慢慢查。
+
+但我非去不可。那時我正派駐在金融業的客戶端做表單系統，而這場的副標就寫著「以金融業為例」。我每天面對的，就是一大堆欄位定義、業務規則，和不知道哪一版才是最新的規格書。這些剛好都是 AI 最容易出錯的地方。我想知道，金融業的人是怎麼讓 AI 拿到對的資料。
+
+聽不懂的部分，我的做法是先抓自己聽得懂的。結果講者舉的五個「卡到陰」現場，第二個「過期的規格書」我幾乎每週都會遇到。這篇是我對照現場筆記和投影片整理出來的，技術細節如果有理解不夠深的地方，請以文末的官方文件為準。
+
+## 這場在講什麼
 
 講者一開場丟了三個問題，只要有一個答 Yes，這 40 分鐘就是為你準備的：
 
@@ -321,7 +331,9 @@ Demo 是在 Antigravity 裡，直接叫 Agent「幫這個 BigQuery Dataset 生�
 
 ---
 
-## 我自己帶回家的想法
+## 聽不懂也值得：我帶回來的三件事
+
+BigQuery 和知識圖譜的細節，我到現在還沒完全搞懂。但下面這三件事，我隔天上班就用得上。
 
 **一、Agent 答錯，先查資料，再怪模型。**
 以前看到 AI 答錯，我第一反應是換模型、改提示詞。這場讓我改成先問三件事：它拿到的定義是最新的嗎？它知道欄位該怎麼關聯嗎？它分得出哪些內容是內部專用嗎？
