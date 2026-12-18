@@ -3,6 +3,7 @@ title: '閉包與作用域：Vue composable 為什麼會「共用到同一份資
 description: '閉包聽起來很抽象，但寫 Vue 3 的人其實每天都在用：每個 composable 都是一個閉包。這篇用白話講作用域和閉包，再講三個實際會踩到的坑：ref 放錯位置變成全站共用、setTimeout 拿到舊的值、元件卸載了計時器還在跑。'
 pubDate: 2026-12-18
 category: 'frontend'
+heroImage: '/blog/2026-12-18-closure-scope-vue-composable/cover.png'
 draft: true
 ---
 
@@ -107,6 +108,11 @@ export function useFilter() {
 **放在函式裡面：每次呼叫一份。放在函式外面：全站共用一份。**
 
 這不一定是錯。像登入的使用者資訊，本來就該全站共用，就可以故意放在外面（不過這種需求，用 Pinia 會更清楚）。重點是，你要知道自己選的是哪一種。
+
+<figure>
+  <img src="/blog/2026-12-18-closure-scope-vue-composable/01-backpack.png" alt="左邊三個窗仔各背一個寫著 count:1 的小背包，標題「放在函式裡：一人一份」；右邊三個窗仔用繩子共用一個大背包，標題「放在外面：全站共用」" loading="lazy" />
+  <figcaption>放在函式裡一人一份，放在外面全站共用。</figcaption>
+</figure>
 
 ## 坑二：setTimeout 拿到的是舊的值
 

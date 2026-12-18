@@ -120,6 +120,11 @@ const crmToken = process.env.CRM_API_TOKEN
 
 我的服務部署在雲端平台上，金鑰就設定在平台的環境變數裡。還有一件很重要的事：**金鑰要能換。** 萬一哪天懷疑外洩了，你要能在幾分鐘內換一把新的，而不是要改程式、重新部署才能換。
 
+<figure>
+  <img src="/blog/2026-12-18-webhook-middleware-nodejs/01-five-checks.png" alt="窗仔戴著耳機當總機，桌上依序是驗章、200 回條、處理過名冊、失敗紀錄筆記本、上鎖的金鑰盒，信從左邊進來，通過五關後從右邊送出" loading="lazy" />
+  <figcaption>五道關卡都過了，才把資料轉出去。</figcaption>
+</figure>
+
 ## 小結
 
 | 要做的事 | 沒做會怎樣 |

@@ -3,6 +3,7 @@ title: '?. 和 ??：表單裡的 0，不該被當成「沒填」'
 description: '後台表單最常見的兩種資料問題：API 回來的物件少了一層，畫面直接壞掉；庫存填了 0，卻被顯示成「未設定」。用可選鏈 ?. 和空值合併 ?? 解決，順便講 ?? 跟 || 差在哪、什麼時候不該用 ?.。'
 pubDate: 2026-12-18
 category: 'frontend'
+heroImage: '/blog/2026-12-18-optional-chaining-nullish-coalescing/cover.png'
 draft: true
 ---
 
@@ -101,6 +102,11 @@ undefined ?? '未設定' // '未設定'
 | `undefined` | `'預設'` | `'預設'` |
 
 我自己的判斷方式：**數字、勾選框、可以留白的文字，一律用 `??`。** 只有「空字串也要當成沒填」的情況，才用 `||`。
+
+<figure>
+  <img src="/blog/2026-12-18-optional-chaining-nullish-coalescing/01-zero-is-not-empty.png" alt="兩個篩網：寫著 || 的篩網把 0 和空白都篩進「預設」箱子，寫著 ?? 的篩網只篩掉 null，0 留了下來；窗仔在旁邊比讚，上方寫著「0 也是有填」" loading="lazy" />
+  <figcaption>|| 會把 0 和空白一起篩掉，?? 只篩掉真的沒有值的。</figcaption>
+</figure>
 
 ## 兩個一起用
 

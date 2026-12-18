@@ -3,6 +3,7 @@ title: 'Puppeteer 拿來爬資料，我拿 Playwright 來驗收表單'
 description: '大家認識 Puppeteer，多半是因為爬蟲。同一套「用程式開瀏覽器」的能力，我拿來做另一件事：用 Playwright 照規格逐條驗收表單規則，像使用者一樣點、打字、看錯誤訊息，再截圖留證據。這篇講兩者差在哪、怎麼寫一條驗收測試，以及幾個讓測試不再時好時壞的習慣。'
 pubDate: 2026-12-18
 category: 'frontend'
+heroImage: '/blog/2026-12-18-playwright-form-acceptance/cover.png'
 draft: true
 ---
 
@@ -63,6 +64,11 @@ test('R-03 手機號碼正確時，可以送出', async ({ page }) => {
 ```
 
 一條規則至少寫兩個測試：一個正向（填對的會過），一個反向（填錯的會被擋）。只測正向，你永遠不知道它是真的有檢查，還是根本沒檢查。
+
+<figure>
+  <img src="/blog/2026-12-18-playwright-form-acceptance/01-two-tests.png" alt="窗仔拿著 R-03 規則卡、脖子掛著相機，站在岔路口；左邊路牌「正向：0912345678」，右邊路牌「反向：12345」，終點是「手機號碼格式不正確」的牌子，兩條路的終點都打勾" loading="lazy" />
+  <figcaption>一條規則，正反兩個測試，都拍照留證據。</figcaption>
+</figure>
 
 ## 讓測試不再時好時壞的四個習慣
 

@@ -3,6 +3,7 @@ title: '一鍵複製，不用再裝 Clipboard.js 了'
 description: '以前做「一鍵複製」幾乎都會裝 Clipboard.js，現在瀏覽器內建的 navigator.clipboard.writeText 就做得到。這篇講原生寫法、為什麼在 http 網址上會失效、要不要留舊瀏覽器的備案，最後包成一個 Vue 3 的 useCopy，按下去顯示「已複製」兩秒。'
 pubDate: 2026-12-18
 category: 'frontend'
+heroImage: '/blog/2026-12-18-copy-to-clipboard-native/cover.png'
 draft: true
 ---
 
@@ -33,6 +34,11 @@ async function copy(text) {
 
 **一、網址不是 https。**
 `navigator.clipboard` 只能在「安全環境」使用：`https` 的網站，或是 `localhost`。所以本機開發時一切正常，部署到內網一個 `http://` 開頭的測試機，`navigator.clipboard` 就變成 `undefined`。
+
+<figure>
+  <img src="/blog/2026-12-18-copy-to-clipboard-native/01-https-only.png" alt="窗仔拿著寫著「優惠碼」的紙條，從開著的 https 門走過去，旁邊的 http 門上了鎖，箭頭繞過鎖住的門，指向剪貼簿" loading="lazy" />
+  <figcaption>剪貼簿只開 https 這扇門。</figcaption>
+</figure>
 
 **二、不是使用者主動觸發的。**
 瀏覽器不讓網頁在背景偷偷改你的剪貼簿，複製最好放在使用者點擊的事件裡。特別是先 `await` 打完 API、拿到資料才複製的情況，在 Safari 上比較容易失敗。可以的話，先把要複製的內容準備好，按下去就直接複製。
