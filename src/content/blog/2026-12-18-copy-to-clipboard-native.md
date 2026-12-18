@@ -4,7 +4,7 @@ description: '以前做「一鍵複製」幾乎都會裝 Clipboard.js，現在�
 pubDate: 2026-12-18
 category: 'frontend'
 heroImage: '/blog/2026-12-18-copy-to-clipboard-native/cover.png'
-draft: true
+draft: false
 ---
 
 **一句話：現在的瀏覽器，一行 `navigator.clipboard.writeText()` 就能複製，大多數情況不用再裝套件。**

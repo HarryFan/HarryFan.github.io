@@ -4,7 +4,7 @@ description: '後台表單最常見的兩種資料問題：API 回來的物件�
 pubDate: 2026-12-18
 category: 'frontend'
 heroImage: '/blog/2026-12-18-optional-chaining-nullish-coalescing/cover.png'
-draft: true
+draft: false
 ---
 
 **一句話：`?.` 讓你安全地往下讀資料，`??` 只在「真的沒有值」的時候才給預設值。**

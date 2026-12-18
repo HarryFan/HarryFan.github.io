@@ -4,7 +4,7 @@ description: '閉包聽起來很抽象，但寫 Vue 3 的人其實每天都在�
 pubDate: 2026-12-18
 category: 'frontend'
 heroImage: '/blog/2026-12-18-closure-scope-vue-composable/cover.png'
-draft: true
+draft: false
 ---
 
 **一句話：閉包就是「函式會記得它被建立時，旁邊有哪些變數」。**

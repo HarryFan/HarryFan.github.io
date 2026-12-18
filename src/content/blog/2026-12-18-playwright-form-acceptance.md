@@ -4,7 +4,7 @@ description: '大家認識 Puppeteer，多半是因為爬蟲。同一套「用�
 pubDate: 2026-12-18
 category: 'frontend'
 heroImage: '/blog/2026-12-18-playwright-form-acceptance/cover.png'
-draft: true
+draft: false
 ---
 
 **一句話：用程式開瀏覽器，不只能爬資料，也能代替你一條一條驗收表單。**

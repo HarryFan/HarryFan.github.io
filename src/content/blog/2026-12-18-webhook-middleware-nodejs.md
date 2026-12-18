@@ -4,7 +4,7 @@ description: '兩個系統要互相傳資料，但彼此不認識怎麼辦？中
 pubDate: 2026-12-18
 category: 'frontend'
 heroImage: '/blog/2026-12-18-webhook-middleware-nodejs/cover.png'
-draft: true
+draft: false
 ---
 
 **一句話：中介層就是兩個系統之間的翻譯兼總機，A 一有變動就通知它，它整理好再轉給 B。**

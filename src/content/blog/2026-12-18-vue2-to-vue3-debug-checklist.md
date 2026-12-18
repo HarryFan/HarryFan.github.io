@@ -4,7 +4,7 @@ description: 'Vue 2 升 Vue 3 之後，最麻煩的不是報錯，而是不報�
 pubDate: 2026-12-18
 category: 'frontend'
 heroImage: '/blog/2026-12-18-vue2-to-vue3-debug-checklist/cover.png'
-draft: true
+draft: false
 ---
 
 **一句話：Vue 3 升級最難的不是報錯，是不報錯但行為變了。**
