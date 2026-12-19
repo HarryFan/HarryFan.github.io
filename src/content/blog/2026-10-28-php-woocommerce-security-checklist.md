@@ -2,7 +2,7 @@
 title: '你的 PHP 網站，上次更新是什麼時候？從國外 WooCommerce 案例看電商資安'
 description: '2026 年 10 月 PHP 本身出了可遠端執行的漏洞（PHP2Shell），WooCommerce 外掛也接連被拿來側錄結帳頁、植入後門。整理幾個國外公開案例，以及經營 PHP／WordPress 電商這週就該做的檢查。'
 pubDate: 2026-10-28
-category: 'frontend'
+category: ['security']
 heroImage: '/blog/2026-10-28-php-woocommerce-security-checklist/cover.png'
 ---
 

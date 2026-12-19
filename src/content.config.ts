@@ -1,5 +1,6 @@
 import { glob } from 'astro/loaders';
 import { defineCollection, z } from 'astro:content';
+import { CATEGORY_SLUGS } from './consts';
 
 const blog = defineCollection({
 	loader: glob({ base: './src/content/blog', pattern: '**/*.{md,mdx}' }),
@@ -10,7 +11,11 @@ const blog = defineCollection({
 		updatedDate: z.coerce.date().optional(),
 		heroImage: z.string().optional(),
 		heroVideo: z.string().optional(),
-		category: z.enum(['frontend', 'ai', 'events', 'career', 'reviews']).default('frontend'),
+		// 可寫單一分類 'vue'，或多個 ['vue', 'testing']；統一轉成陣列，第一個是主分類
+		category: z
+			.union([z.enum(CATEGORY_SLUGS), z.array(z.enum(CATEGORY_SLUGS)).min(1)])
+			.default('frontend')
+			.transform((v) => (Array.isArray(v) ? v : [v])),
 		draft: z.boolean().optional().default(false),
 	}),
 });

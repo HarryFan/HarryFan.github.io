@@ -2,7 +2,7 @@
 title: 'Vue 2 升 Vue 3，畫面怪怪的時候我先查這幾個地方'
 description: 'Vue 2 升 Vue 3 之後，最麻煩的不是報錯，而是不報錯：事件觸發兩次、v-model 綁不上、陣列改了 watch 卻沒反應。這篇整理升級後最常見的七種「怪怪的」，每一種寫上症狀、原因和改法，最後附上我用來找問題的工具。'
 pubDate: 2026-12-18
-category: 'frontend'
+category: ['vue']
 heroImage: '/blog/2026-12-18-vue2-to-vue3-debug-checklist/cover.png'
 draft: false
 ---

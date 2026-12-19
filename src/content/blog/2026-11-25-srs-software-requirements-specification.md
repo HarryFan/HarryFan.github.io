@@ -2,7 +2,7 @@
 title: 'SRS 是什麼？把「我要這個功能」寫成開發、測試都看得懂的軟體需求規格書'
 description: 'SRS（Software Requirements Specification）用來定義軟體的功能、品質要求與限制。從訂單匯出的例子，拆解它和 PRD、User Story 的差別，示範可驗收需求、追溯表與小型專案範本，也談怎麼讓 AI 協助整理需求。'
 pubDate: 2026-11-25
-category: 'frontend'
+category: ['testing']
 heroImage: '/blog/2026-11-25-srs-software-requirements-specification/cover.png'
 draft: false
 ---

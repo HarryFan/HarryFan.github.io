@@ -3,7 +3,7 @@ title: 'Weebly 要停止服務了？搬到 WordPress 前先做這份備份清單
 description: 'Weebly 在包含台灣在內的 67 個國家逐步停止服務。這篇整理官方期限、資料備份、Weebly 轉 WordPress 的幾種做法，以及網域、SEO、表單、商店資料切換時最容易漏掉的地方。'
 pubDate: 2026-08-22
 heroImage: '/blog/2026-08-22-weebly-to-wordpress-migration-note/cover.png'
-category: 'frontend'
+category: ['devops']
 ---
 
 今天在 Threads 看到有人說 Weebly 即將停止服務，下面接著就是「免費搬家」、「一鍵套版」、「WordPress 主機」之類的服務文。

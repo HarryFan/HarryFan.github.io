@@ -2,7 +2,7 @@
 title: 'SDD 定骨架、RDD 問到位、TDD 驗到死：我用 AI 做原型的三段式工作流'
 description: '客戶說「做一個 XXX」，你就開始寫 code？那你大概會做三次。這篇記錄我怎麼在動手之前，先用三個步驟把需求問清楚、把規格寫明白、把驗收標準定死——然後才讓 AI Agent 幫我寫 code。就像蓋房子之前要先畫藍圖、跟屋主確認每個房間怎麼用、最後請驗屋師逐項檢查一樣。'
 pubDate: 2026-08-19
-category: 'ai'
+category: ['ai', 'testing']
 heroImage: '/blog/2026-08-19-sdd-rdd-tdd-ai-prototype-workflow/cover.jpg'
 tags: ['AI 工作流', '專案管理', 'TDD', '接案', '前端筆記']
 ---

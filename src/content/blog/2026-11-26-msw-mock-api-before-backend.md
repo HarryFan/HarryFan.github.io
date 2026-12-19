@@ -2,7 +2,7 @@
 title: '後端 API 還沒好，前端不用等：用 MSW 在瀏覽器裡攔截請求、回假資料'
 description: '前端照常打 API，MSW 在半路把請求攔下來，回一份假資料。等後端 API 好了，把 MSW 關掉就好，前端程式一行都不用改。這篇整理 MSW 在 Vue 3 + Vite 的設定、怎麼讓 vitest 共用同一份假資料，還有我踩過的幾個坑。'
 pubDate: 2026-11-26
-category: 'frontend'
+category: ['testing', 'frontend']
 heroImage: '/blog/2026-11-26-msw-mock-api-before-backend/cover.png'
 draft: false
 ---

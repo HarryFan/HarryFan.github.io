@@ -3,7 +3,7 @@ title: '一張邀請函做到什麼程度：貓空聚會落地頁的技術拆解
 description: '一場朋友間的貓空茶會，我把邀請函做成了落地頁：程序化生成的 WebGL 山脊背景、一個 boolean 同時重畫三層渲染、拒絕 IntersectionObserver 的捲動進場、以及會從你點的那一格長出來的 FLIP 燈箱。這篇把每個效果拆到可以複製的程度。後續改版的段落一併收錄：拆成多頁時兩個自認聰明的決定當場崩掉、嵌一支 YouTube 的真實代價，以及為什麼 Wikimedia Commons 的素材比 Flickr 更自由。'
 pubDate: 2026-07-19
 updatedDate: 2026-07-19
-category: 'frontend'
+category: ['creative']
 heroImage: '/blog/2026-07-19-maokong-landing-page-neubrutalism-webgl/cover.png'
 tags: ['three.js', 'GSAP', 'FLIP 動畫', '新粗獷主義', '落地頁', '前端筆記']
 ---

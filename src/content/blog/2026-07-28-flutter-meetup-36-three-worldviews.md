@@ -2,7 +2,7 @@
 title: '不會 Dart 也做得出 Flutter Web，但 Canvas 有四筆過路費要付'
 description: 'AI 補掉了語言門檻，我不會 Dart 也做完了一個 Flutter Web 訂票 App。但按下 F12 就會發現，Vue 跟 React 交出的是 DOM 節點，Flutter 交出的是一張畫布，而畫布要付 SEO、無障礙、首屏、文字選取這四筆過路費。文末給三個順序不能換的選型問題，幫你決定這個專案該不該用 Flutter Web。'
 pubDate: 2026-07-28
-category: 'frontend'
+category: ['flutter', 'events']
 heroImage: '/blog/2026-07-28-flutter-meetup-36-three-worldviews.jpg'
 tags: ['Flutter', 'Flutter Web', 'Vue', 'React', '技術選型', '演講']
 ---

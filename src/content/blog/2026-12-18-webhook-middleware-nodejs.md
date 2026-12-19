@@ -2,7 +2,7 @@
 title: '前端也能寫的中介層：用 Node.js 接 Webhook，把會員資料同步過去'
 description: '兩個系統要互相傳資料，但彼此不認識怎麼辦？中間放一個小小的 Node.js 服務：A 系統一有變動就打 Webhook 過來，它整理好資料再轉給 B 系統。這篇用我做過的電商會員同步當例子，講中介層最重要的五件事：驗證簽章、先回 200、不要重複處理、失敗要留紀錄、金鑰不能寫死。'
 pubDate: 2026-12-18
-category: 'frontend'
+category: ['backend']
 heroImage: '/blog/2026-12-18-webhook-middleware-nodejs/cover.png'
 draft: false
 ---

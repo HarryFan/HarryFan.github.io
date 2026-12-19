@@ -2,7 +2,7 @@
 title: 'Flutter Web Hot Reload 正式版：拿掉 experimental flag，日常開發最有感的一步'
 description: 'Flutter 的 Web Hot Reload 終於脫離實驗階段，不再需要 experimental flag，直接開箱即用。這篇聊聊為什麼「熱重載」對 Web 開發者才是真正的生產力分水嶺，同時誠實面對 Flutter Web 的 SEO 硬傷，以及它真正的甜蜜區：看盤、dashboard 這類 UI 密集、登入後的應用。'
 pubDate: 2026-07-12
-category: 'frontend'
+category: ['flutter']
 heroImage: '/blog/2026-07-12-flutter-web-hot-reload-ga.png'
 tags: ['Flutter', 'Flutter Web', 'Hot Reload', '前端', '跨平台']
 ---

@@ -2,7 +2,7 @@
 title: '工具不用討人喜歡，只要夠快、夠準：v-conf 2026 聽尤雨溪講 Agent 時代的工具鏈'
 description: 'v-conf Taiwan 2026 開場，尤雨溪（Evan You）分享 Vue / Vite / VoidZero 的近況，後半段談 AI agent 時代工具該怎麼重新設計：驗證要快、選項只留事實、給 agent 查模組圖而不是 grep、build / lint / test 共用同一份狀態。整理演講重點與我自己的對照。'
 pubDate: 2026-10-17
-category: 'events'
+category: ['events', 'vue']
 heroImage: '/blog/2026-10-17-vconf-2026-evan-you-agent-first-toolchain/cover.png'
 ---
 

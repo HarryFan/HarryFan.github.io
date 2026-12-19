@@ -2,7 +2,7 @@
 title: '他連我買什麼都知道，為什麼還是假客服？工程師能在訂單系統裡做的 5 道防線'
 description: '詐騙電話能念出你的姓名、商品和金額，不代表他是客服。我把「一張白板」這集的內容，換成工程師的角度寫一次：訂單資料為什麼會被拿去詐騙，以及我們在後台權限、欄位遮罩、匯出紀錄、外洩通知和 App 查證入口上，可以先做好哪些事。'
 pubDate: 2026-11-20
-category: 'frontend'
+category: ['security']
 heroImage: '/blog/2026-11-20-fake-customer-service-order-data/cover.png'
 draft: false
 ---

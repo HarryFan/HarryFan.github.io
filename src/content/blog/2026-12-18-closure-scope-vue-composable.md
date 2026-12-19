@@ -2,7 +2,7 @@
 title: '閉包與作用域：Vue composable 為什麼會「共用到同一份資料」'
 description: '閉包聽起來很抽象，但寫 Vue 3 的人其實每天都在用：每個 composable 都是一個閉包。這篇用白話講作用域和閉包，再講三個實際會踩到的坑：ref 放錯位置變成全站共用、setTimeout 拿到舊的值、元件卸載了計時器還在跑。'
 pubDate: 2026-12-18
-category: 'frontend'
+category: ['vue', 'frontend']
 heroImage: '/blog/2026-12-18-closure-scope-vue-composable/cover.png'
 draft: false
 ---

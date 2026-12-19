@@ -3,7 +3,7 @@ title: '「這個套件能商用嗎？」星星數回答不了的問題：開源
 description: '技術選型會議上有人問「這套件能商用嗎」，答案常常是「兩萬星星，很多人在用」。這篇整理寬鬆授權、copyleft、source-available 三個等級的差別，GPL／LGPL／AGPL 在 SaaS 情境下的觸發條件，五個最常踩的坑，以及一份十分鐘就能跑完的授權檢查清單。'
 pubDate: 2026-08-29
 heroImage: '/blog/2026-08-29-open-source-license-commercial-use-checklist/cover.png'
-category: 'career'
+category: ['career']
 ---
 
 *English version: ["Can We Use This Package Commercially?" The Question GitHub Stars Can't Answer](/blog/2026-08-29-open-source-license-commercial-use-checklist-en/)*

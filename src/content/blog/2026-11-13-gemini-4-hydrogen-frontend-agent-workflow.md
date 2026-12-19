@@ -2,7 +2,7 @@
 title: 'Gemini 4 Hydrogen 發布：前端工程師該怎麼評估 AI Agent 的交付能力？'
 description: '核對 Google 官方公告與 Gemini App 文件，釐清 Hydrogen 的速度數據、思考層級與介面差異，再從 Vue 前端工作的角度，整理一套能實際驗收 AI Agent 的方法。'
 pubDate: 2026-11-13
-category: 'ai'
+category: ['ai']
 heroImage: '/blog/2026-11-13-gemini-4-hydrogen-frontend-agent-workflow/cover-illustration.webp'
 ---
 

@@ -2,7 +2,7 @@
 title: 'AI 寫前端老是停在好幾年前？我拿 Google 的 modern-web-guidance 掃了自己的部落格'
 description: 'modern-web-guidance 是 Chrome 團隊跟 Edge、Firefox、MDN 一起維護的 agent skill，讓 Claude Code、Codex 這類 coding agent 寫前端之前，先查一份「現在瀏覽器已經能怎麼做」的指南。這篇整理它怎麼運作、怎麼裝、我實際跑的結果，還有裝之前要注意的三件事。'
 pubDate: 2026-11-12
-category: 'ai'
+category: ['ai', 'frontend']
 heroImage: '/blog/2026-11-12-modern-web-guidance-skill/cover.png'
 draft: false
 ---

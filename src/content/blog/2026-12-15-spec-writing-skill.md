@@ -2,7 +2,7 @@
 title: '規格沒寫清楚，最後吃虧的是自己：我為什麼做了「規格書撰寫」skill'
 description: '規則打了勾，實測卻不過；三份文件講三種說法；接案範圍越做越大。這些坑踩多了，我才發現問題不在寫程式，而在一開始沒把規格講清楚。於是我參考 obra/superpowers 的 brainstorming，做了一個用聊天產出規格書的 Claude skill。'
 pubDate: 2026-12-15
-category: 'ai'
+category: ['ai', 'testing']
 heroImage: '/blog/2026-12-15-spec-writing-skill/cover.png'
 draft: false
 ---

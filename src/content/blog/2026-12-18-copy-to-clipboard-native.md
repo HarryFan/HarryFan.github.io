@@ -2,7 +2,7 @@
 title: '一鍵複製，不用再裝 Clipboard.js 了'
 description: '以前做「一鍵複製」幾乎都會裝 Clipboard.js，現在瀏覽器內建的 navigator.clipboard.writeText 就做得到。這篇講原生寫法、為什麼在 http 網址上會失效、要不要留舊瀏覽器的備案，最後包成一個 Vue 3 的 useCopy，按下去顯示「已複製」兩秒。'
 pubDate: 2026-12-18
-category: 'frontend'
+category: ['frontend', 'vue']
 heroImage: '/blog/2026-12-18-copy-to-clipboard-native/cover.png'
 draft: false
 ---

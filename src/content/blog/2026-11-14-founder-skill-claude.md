@@ -2,7 +2,7 @@
 title: '花錢開店之前，先讓 Claude 開一場董事會：Founder skill 安裝與使用筆記'
 description: 'Founder skill 是一組 11 個免費開源的 Claude 技能，把董事會、消費者小組、CFO、行銷總監通通變成指令，在你真的砸錢之前先把生意壓力測試一輪。整理它在做什麼、怎麼裝、該用什麼順序跑，還有我打算怎麼拿它來檢查自己的小電商副業。'
 pubDate: 2026-11-14
-category: 'ai'
+category: ['ai']
 heroImage: '/blog/2026-11-14-founder-skill-claude/cover.webp'
 draft: false
 ---

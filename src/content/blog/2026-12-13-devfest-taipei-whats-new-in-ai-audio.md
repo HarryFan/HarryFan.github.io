@@ -2,7 +2,7 @@
 title: '做自媒體的人，為什麼要聽 AI 聲音？會聽、會說話、還能作曲：DevFest Taipei 2026「What''s new in AI Audio?」筆記'
 description: '我自己錄 Podcast、剪影片，最花時間的就是逐字稿、配音和配樂，所以選了這場。DevFest Taipei 2026 上，Google DeepMind 的 Thor Schaeff 一口氣介紹 Gemini 的聲音家族：Live Translate、Gemini Transcribe 智慧轉錄、Decisions API、Gemini 3.8 Flash TTS 聲音設計，Gemini 4 Live 把難的工作丟到背景去想，最後再加碼 Lyria 3.5 做音樂。整理現場 demo 和我自己的前端觀察。'
 pubDate: 2026-12-13
-category: 'events'
+category: ['events', 'ai-media']
 heroImage: '/blog/2026-12-13-devfest-taipei-whats-new-in-ai-audio/cover.png'
 draft: false
 ---

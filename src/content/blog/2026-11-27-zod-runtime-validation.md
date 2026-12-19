@@ -2,7 +2,7 @@
 title: 'TypeScript 型別只管到編譯：用 Zod 在執行時把關資料'
 description: 'TypeScript 的型別寫得再漂亮，API 真的回了奇怪的東西，它也攔不住。Zod 讓你寫一份規格，同時拿來在執行時檢查資料、又自動產生 TS 型別。這篇用白話整理 Zod 是什麼、怎麼寫、常用在哪裡，還有我踩過的一個坑。'
 pubDate: 2026-11-27
-category: 'frontend'
+category: ['frontend']
 heroImage: '/blog/2026-11-27-zod-runtime-validation/cover.png'
 draft: false
 ---

@@ -2,7 +2,7 @@
 title: '人在外面逛街，Podcast 在家裡剪：我怎麼讓雲端 AI、自己的 Mac 跟手機一起剪完一集訪談'
 description: '一集 65 分鐘的訪談 Podcast，從 v5 改到 v9，我人都在外面，手上只有手機跟藍牙耳機。整理這套分工：判斷在雲端、苦工在自家 Mac、耳朵在手機，以及中間踩到的硬碟爆滿、句間雜音、背景程序被砍。'
 pubDate: 2026-10-15
-category: 'ai'
+category: ['ai-media']
 heroImage: '/blog/2026-10-15-podcast-editing-cloud-mac-phone/cover.png'
 ---
 

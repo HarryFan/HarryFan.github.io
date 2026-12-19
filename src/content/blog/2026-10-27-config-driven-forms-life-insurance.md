@@ -2,7 +2,7 @@
 title: '第一次做人壽專案：我寫的不是畫面，是設定檔'
 description: '到職第一週，我在一個人壽的行動投保專案刻了五份申請書和同意書，卻幾乎沒寫 Vue 元件，寫的都是 JSON 設定檔。這篇整理這種「設定檔驅動」的開發方式為什麼在保險、銀行特別常見，前端在裡面的角色變成什麼，還有我第一週踩到的幾個坑。'
 pubDate: 2026-10-27
-category: 'frontend'
+category: ['vue']
 heroImage: '/blog/2026-10-27-config-driven-forms-life-insurance/cover.png'
 draft: true
 ---

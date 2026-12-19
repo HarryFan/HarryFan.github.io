@@ -10,8 +10,11 @@ import { CATEGORIES, SITE_TITLE } from '../consts';
 type RelatedPost = { id: string; title: string; description: string; pubDate: Date };
 type Props = CollectionEntry<'blog'>['data'] & { related?: RelatedPost[] };
 
-const { title, description, pubDate, updatedDate, heroImage, heroVideo, category, related = [] } = Astro.props;
-const sectionName = CATEGORIES[category];
+const { title, description, pubDate, updatedDate, heroImage, heroVideo, related = [] } = Astro.props;
+// 關於頁等非文章頁也共用這個版型，沒有分類
+const category = Astro.props.category ?? [];
+const primaryCategory = category[0];
+const sectionName = primaryCategory ? CATEGORIES[primaryCategory] : undefined;
 const siteUrl = new URL('/', Astro.site).href;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 
@@ -30,7 +33,7 @@ const jsonLd = {
 			datePublished: pubDate.toISOString(),
 			dateModified: (updatedDate ?? pubDate).toISOString(),
 			inLanguage: 'zh-Hant-TW',
-			articleSection: sectionName,
+			articleSection: category.map((c) => CATEGORIES[c]),
 			...(heroSrc ? { image: new URL(heroSrc, Astro.site).href } : {}),
 			mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
 			author: {
@@ -45,8 +48,10 @@ const jsonLd = {
 			'@type': 'BreadcrumbList',
 			itemListElement: [
 				{ '@type': 'ListItem', position: 1, name: SITE_TITLE, item: siteUrl },
-				{ '@type': 'ListItem', position: 2, name: sectionName, item: new URL(`/blog/category/${category}/`, Astro.site).href },
-				{ '@type': 'ListItem', position: 3, name: title, item: pageUrl },
+				...(primaryCategory
+					? [{ '@type': 'ListItem', position: 2, name: sectionName, item: new URL(`/blog/category/${primaryCategory}/`, Astro.site).href }]
+					: []),
+				{ '@type': 'ListItem', position: primaryCategory ? 3 : 2, name: title, item: pageUrl },
 			],
 		},
 	],
@@ -154,6 +159,23 @@ const jsonLd = {
 				opacity: 0.88;
 			}
 
+			.post-cats {
+				display: flex;
+				flex-wrap: wrap;
+				gap: 0.5rem;
+				margin: 1rem 0 0;
+			}
+
+			.post-cats a {
+				padding: 0.25rem 0.55rem;
+				background: var(--paper);
+				border: 2px solid var(--rule);
+				color: rgb(var(--ink));
+				font-size: 0.85rem;
+				font-weight: 700;
+				text-decoration: none;
+			}
+
 			.related {
 				margin-top: clamp(2.5rem, 6vw, 4rem);
 				padding-top: 1.5rem;
@@ -235,6 +257,13 @@ const jsonLd = {
 							}
 						</div>
 						<h1>{title}</h1>
+						{category.length > 0 && (
+							<p class="post-cats">
+								{category.map((c) => (
+									<a href={`/blog/category/${c}/`}>{CATEGORIES[c]}</a>
+								))}
+							</p>
+						)}
 						<hr />
 					</div>
 					<slot />

@@ -11,8 +11,13 @@ export async function getStaticPaths() {
 	const sorted = [...posts].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 	return posts.map((post) => {
 		// 文末推薦同分類最新 3 篇，讓讀者讀完有下一篇可以點，拉長停留時間
+		// 先比共同分類數，再比新舊；至少要跟主分類相同
+		const mine = post.data.category;
 		const related = sorted
-			.filter((p) => p.id !== post.id && p.data.category === post.data.category && !p.data.draft)
+			.filter((p) => p.id !== post.id && !p.data.draft && p.data.category.includes(mine[0]))
+			.map((p) => ({ p, overlap: p.data.category.filter((c) => mine.includes(c)).length }))
+			.sort((a, b) => b.overlap - a.overlap || b.p.data.pubDate.valueOf() - a.p.data.pubDate.valueOf())
+			.map(({ p }) => p)
 			.slice(0, 3)
 			.map((p) => ({ id: p.id, title: p.data.title, description: p.data.description, pubDate: p.data.pubDate }));
 		return {

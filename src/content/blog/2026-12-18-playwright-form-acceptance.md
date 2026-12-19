@@ -2,7 +2,7 @@
 title: 'Puppeteer 拿來爬資料，我拿 Playwright 來驗收表單'
 description: '大家認識 Puppeteer，多半是因為爬蟲。同一套「用程式開瀏覽器」的能力，我拿來做另一件事：用 Playwright 照規格逐條驗收表單規則，像使用者一樣點、打字、看錯誤訊息，再截圖留證據。這篇講兩者差在哪、怎麼寫一條驗收測試，以及幾個讓測試不再時好時壞的習慣。'
 pubDate: 2026-12-18
-category: 'frontend'
+category: ['testing']
 heroImage: '/blog/2026-12-18-playwright-form-acceptance/cover.png'
 draft: false
 ---

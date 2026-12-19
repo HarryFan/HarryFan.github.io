@@ -2,7 +2,7 @@
 title: '壽險業的 UI Kit 不是一套按鈕：從一個表單套件學到的八個心法'
 description: '我之前面試過一個要做 UI Kit 的前端主任職缺，沒上。後來在人壽的行動投保專案天天用公司的表單套件，才看懂壽險業的 UI Kit 到底在做什麼：它不是一套好看的元件，是一份「欄位、排版、規則、文字」的契約，加上一個規則引擎和一組有門檻的擴充點。這篇整理我從使用端反推出來的做法和心法。'
 pubDate: 2026-11-05
-category: 'frontend'
+category: ['frontend']
 heroImage: '/blog/2026-11-05-life-insurance-ui-kit-lessons/cover.png'
 draft: true
 ---

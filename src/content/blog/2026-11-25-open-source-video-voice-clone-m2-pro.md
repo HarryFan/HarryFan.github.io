@@ -2,7 +2,7 @@
 title: '用開源工具做 AI 影片，怎麼把技術串起來：配音、走位、生成、剪輯一條龍筆記'
 description: '想每兩天出一支 AI 短片，雲端點數一支就要台幣 900 元。我把整條流程拆開，看哪一段可以換成開源工具：VoxCPM2 複製自己的聲音、Blender 方塊假人排走位、MiniMax H3 在 M2 Pro 上本機生影片、FFmpeg 和 Whisper 收尾。整理每一段吃什麼、吐什麼、怎麼接，以及實測的時間。'
 pubDate: 2026-11-25
-category: 'ai'
+category: ['ai-media']
 heroImage: '/blog/2026-11-25-open-source-video-voice-clone-m2-pro/cover.png'
 draft: false
 ---

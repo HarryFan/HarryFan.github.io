@@ -12,12 +12,12 @@ const allPosts = (await getCollection('blog'))
 	.filter((post) => !post.data.draft)
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-const posts = allPosts.filter((post) => post.data.category !== 'reviews');
+const posts = allPosts.filter((post) => !post.data.category.includes('reviews'));
 
 const counts = Object.fromEntries(
 	Object.keys(CATEGORIES).map((slug) => [
 		slug,
-		allPosts.filter((p) => p.data.category === slug).length,
+		allPosts.filter((p) => p.data.category.includes(slug as never)).length,
 	])
 );
 ---

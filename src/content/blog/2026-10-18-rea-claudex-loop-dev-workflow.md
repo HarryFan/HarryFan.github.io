@@ -2,7 +2,7 @@
 title: '先拆別人的，再讓另一個模型審我的：我用 rea 跟 claudex-loop 開發的方法'
 description: '最近做 side project 多了兩個習慣：看到別人做得好的功能，就用 rea 拆開來看；要動手寫之前，用 claudex-loop 讓 Codex 審 Claude 寫的計畫，寫完再找全新的 session 檢查。這篇整理兩個工具怎麼裝、怎麼用，還有我這週踩到的兩個坑。'
 pubDate: 2026-10-18
-category: 'ai'
+category: ['ai']
 heroImage: '/blog/2026-10-18-rea-claudex-loop-dev-workflow/cover.png'
 draft: false
 ---

@@ -2,7 +2,7 @@
 title: '別只叫 AI 做出電影感：我用 shot-director 重剪一集應龍恐怖故事'
 description: '旁白配風景不等於會說故事的影片。這次用 cinematic-skills 的 shot-director 拆分鏡，從聲音切點、空間交代到固定鏡頭，重剪一集只聞其聲、不見其形的應龍故事，整理可以直接套用的做法。'
 pubDate: 2026-11-13
-category: 'ai'
+category: ['ai-media']
 heroImage: '/blog/2026-11-13-shot-director-storyboard/cover.png'
 draft: false
 ---

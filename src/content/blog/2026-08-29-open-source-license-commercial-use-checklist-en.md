@@ -3,7 +3,7 @@ title: '"Can We Use This Package Commercially?" The Question GitHub Stars Can''t
 description: 'Someone asks in a tech-selection meeting whether a package is OK for commercial use, and the answer is usually "20k stars, everyone uses it." This post sorts licenses into three tiers (permissive, copyleft, source-available), explains when GPL / LGPL / AGPL actually trigger in a SaaS context, lists the five most common traps, and ends with a ten-minute license checklist.'
 pubDate: 2026-08-29
 heroImage: '/blog/2026-08-29-open-source-license-commercial-use-checklist/cover.png'
-category: 'career'
+category: ['career']
 ---
 
 *中文版在這裡：[「這個套件能商用嗎？」星星數回答不了的問題](/blog/2026-08-29-open-source-license-commercial-use-checklist/)*

@@ -18,7 +18,7 @@ export const GET: APIRoute = async ({ site }) => {
 	];
 
 	for (const [slug, name] of Object.entries(CATEGORIES)) {
-		const inCat = posts.filter((p) => p.data.category === slug);
+		const inCat = posts.filter((p) => p.data.category[0] === slug);
 		if (inCat.length === 0) continue;
 		lines.push(`## ${name}`, '');
 		for (const p of inCat) {

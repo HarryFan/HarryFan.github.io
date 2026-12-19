@@ -2,7 +2,7 @@
 title: '零 3D 檔案，用幾何基元拼一支會滾動的 AirPods Pro 旗艦頁'
 description: '我做了一頁 AirPods Pro 概念旗艦官網，整支耳機和充電盒沒有任何 .glb 模型檔，全部用 Three.js 的球體、膠囊、圓角盒即時算出來。這篇拆三件事：怎麼用幾何基元拼出可辨識的產品、滾動怎麼刮擦一條相機時間軸做六幕運鏡，以及一個所有中文開發者都會踩、英文教學卻從不提的斷字爆版坑。'
 pubDate: 2026-07-11
-category: 'frontend'
+category: ['creative']
 heroImage: '/blog/2026-07-11-threejs-airpods-pro-flagship-3d.png'
 tags: ['Three.js', 'GSAP', 'ScrollTrigger', '3D', '前端筆記']
 ---

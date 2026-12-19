@@ -19,11 +19,11 @@ const allPosts = (await getCollection('blog')).filter((post) => !post.data.draft
 const counts = Object.fromEntries(
 	Object.keys(CATEGORIES).map((slug) => [
 		slug,
-		allPosts.filter((p) => p.data.category === slug).length,
+		allPosts.filter((p) => p.data.category.includes(slug as CategorySlug)).length,
 	])
 );
 const posts = allPosts
-	.filter((post) => post.data.category === category)
+	.filter((post) => post.data.category.includes(category as CategorySlug))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 

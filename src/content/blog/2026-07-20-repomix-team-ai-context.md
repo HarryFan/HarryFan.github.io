@@ -3,7 +3,7 @@ title: '為什麼我們團隊開始用 Repomix：把「AI 沒看過我們的 cod
 description: '新開一個 AI 對話，它就是不認識你的專案，這是團隊用 AI 修 bug 最大的幻覺來源。這篇記錄我們前端團隊怎麼用 Repomix 把模組程式碼打包成單一上下文檔，搭配 .cursor/rules 形成固定工作流：一支腳本按頁面自動打包、@ 一下就把整個模組餵給 AI，還附上我們實際的 bug 報告模板。'
 pubDate: 2026-07-20
 heroImage: '/blog/2026-07-20-repomix-team-ai-context.png'
-category: 'ai'
+category: ['ai']
 tags: ['Repomix', 'Cursor', 'AI 工作流', '前端筆記', '團隊協作']
 ---
 

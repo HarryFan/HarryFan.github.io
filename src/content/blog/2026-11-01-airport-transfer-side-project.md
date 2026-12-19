@@ -2,7 +2,7 @@
 title: '一則兩萬塊的發案，我拿來練需求分析：機場接送預約單 side project'
 description: '在接案平台看到一則「機場接送預約單＋店家後台」的發案，我沒去投，而是把它當成 side project，從需求分析、規格、領域模型、中文情境測試一路做到能跑的前後台。記錄每一步在做什麼、學到什麼。'
 pubDate: 2026-11-01
-category: 'frontend'
+category: ['vue']
 heroImage: '/blog/2026-11-01-airport-transfer-side-project/screen-booking.png'
 draft: true
 ---

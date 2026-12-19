@@ -2,7 +2,7 @@
 title: '我不寫 Flutter，為什麼還要聽這場？用 Figma＋Widgetbook 讓 AI 驗收 UI｜DevFest Taipei 2026 筆記'
 description: 'AI 說做好了，我怎麼知道它真的做對？畫面跟設計稿不一樣時，以誰為準？我帶著這兩個每天都會遇到的問題，去聽了一場 Flutter 議程。DevFest Taipei 2026，Dustin Liu 用自己的習慣打卡 App「Omi」示範怎麼讓 AI 驗收 Flutter UI：先講清楚「做到什麼程度才算完成」，再用 Widgetbook 重現元件狀態、跟 Figma 逐像素比對，發現差異先確認規格，不讓 AI 直接改。'
 pubDate: 2026-12-13
-category: 'events'
+category: ['events', 'testing']
 heroImage: '/blog/2026-12-13-devfest-taipei-flutter-ai-ui-acceptance/cover.png'
 draft: false
 ---

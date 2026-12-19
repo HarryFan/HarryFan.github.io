@@ -2,7 +2,7 @@
 title: '手機開起來一片空白，LINE 卻正常：一次挖到底的除錯日誌'
 description: '同一個網址，手機 Chrome 一片空白，LINE 內建瀏覽器卻好好的。這篇是完整的除錯過程：SPA rewrite 讓死掉的檔案回 200 text/html、沒有 Error Boundary 讓例外變成白畫面、three.js 把首屏 bundle 撐到 1 MB，以及最後那個只有使用者看得見、我在自己機器上永遠重現不了的 z-fighting。中間我還自己製造了一個 regression。'
 pubDate: 2026-08-05
-category: 'frontend'
+category: ['frontend']
 heroImage: '/blog/2026-08-05-maokong-mobile-blank-page-debugging/cover.png'
 tags: ['除錯', 'three.js', 'Vercel', '效能優化', 'WebGL', '前端筆記']
 ---

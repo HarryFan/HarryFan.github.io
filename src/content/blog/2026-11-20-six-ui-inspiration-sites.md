@@ -2,7 +2,7 @@
 title: '沒靈感、不會配色、叫不出動效名字？前端工程師該收藏的 6 個 UI 網站'
 description: '在 IG 滑到一支介紹「6 個設計師跟前端都在藏的 UI 網站」的短影片，我把 Awwwards、Variant、minimal.gallery、MotionSites、Radix Colors、kittenjam Motion Library 一個一個查過：各自解決什麼問題、要不要錢、能不能接到 Vue + Tailwind + GSAP 的專案裡。'
 pubDate: 2026-11-20
-category: 'frontend'
+category: ['frontend']
 heroImage: '/blog/2026-11-20-six-ui-inspiration-sites/cover.png'
 draft: false
 ---

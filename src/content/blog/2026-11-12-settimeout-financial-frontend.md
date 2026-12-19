@@ -2,7 +2,7 @@
 title: '金融專案不准用 setTimeout？先弄清楚你到底在等什麼'
 description: '閒置登出、交易倒數、等待 API、DOM 更新與交易輪詢，各自需要不同的處理方式。整理金融前端如何減少對 setTimeout 的依賴，也釐清 CSP、Web Worker 與 async／await 幾個容易被說錯的觀念。'
 pubDate: 2026-11-12
-category: 'frontend'
+category: ['frontend']
 draft: true
 ---
 

@@ -2,7 +2,7 @@
 title: 'Railway 環境變數外洩之後：我花 13 分鐘換掉一個同步服務的所有金鑰'
 description: '2026 年 10 月 Railway 公告環境變數可能遭未授權存取。我維護的一個電商會員同步服務照官方建議輪替了全部憑證：盤點、備份、把中斷壓到 13 分鐘、驗證、收尾，還順便挖出更早就存在的外洩跟一個沉默了好幾個月的 bug。'
 pubDate: 2026-11-05
-category: 'frontend'
+category: ['security', 'devops']
 heroImage: '/blog/2026-11-05-railway-incident-credential-rotation/cover.png'
 ---
 

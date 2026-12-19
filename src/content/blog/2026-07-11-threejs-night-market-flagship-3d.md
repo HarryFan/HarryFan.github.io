@@ -2,7 +2,7 @@
 title: '單檔 Three.js 也能做高質感：我把士林夜市小吃重寫成程序化 3D 滾動網站'
 description: '一個做給士林夜市五大名物的 3D 導覽站——章魚燒、珍奶、大雞排、雪花冰、臭豆腐，每一站都是單一自包含 HTML、零資產、純程序化建模。這篇記錄我怎麼把章魚燒那一站從 r128 老寫法升級到現代 ESM，用 RoomEnvironment 做零資產環境反射、只讓霓虹選擇性發光、再靠 clearcoat 醬汁跟會飄的柴魚片把「有料」做出來，以及為什麼我決定先只打磨一站。'
 pubDate: 2026-07-11
-category: 'frontend'
+category: ['creative']
 heroImage: '/blog/2026-07-11-threejs-night-market-flagship-3d.png'
 tags: ['Three.js', 'WebGL', 'PBR', '互動網頁', '前端筆記']
 ---

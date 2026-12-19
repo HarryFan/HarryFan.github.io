@@ -2,7 +2,7 @@
 title: '58 天、約 70 次投遞、10 家面試：2026 第三季資深前端求職心得'
 description: '早上 11 點線上面試，下午 3 點拿到 offer。之前花了 58 天、投了約 70 次，回覆率兩成。整理我自己的求職漏斗數字，以及為什麼 2026 第三季景氣創新高，軟體工程師卻找得這麼辛苦。'
 pubDate: 2026-10-09
-category: 'career'
+category: ['career']
 heroImage: '/blog/2026-10-09-job-search-58-days-70-applications/cover.png'
 ---
 

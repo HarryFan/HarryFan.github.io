@@ -2,7 +2,7 @@
 title: '捲動就是駕駛鏡頭：我用「影片 scrub」做了一個從咖啡果飛到咖啡杯的網站'
 description: '不寫一行 WebGL，也能做出電影感的滾動飛行。這篇拆解 scroll-world 的做法：用 AI 生成五個共用同一段美術指令的黏土場景，把它們變成一鏡到底的短影片，再讓捲動去刷影片的 currentTime，捲多少、鏡頭就飛多少。附完整提示詞配方、引擎旋鈕，以及三次反覆修正踩到的坑。'
 pubDate: 2026-07-13
-category: 'frontend'
+category: ['creative']
 heroImage: '/blog/2026-07-13-scroll-world-video-scrub.png'
 heroVideo: '/works/scroll-world-coffee-demo.mp4'
 tags: ['滾動動畫', 'AI 生成', '前端筆記', '影片 scrub', 'scroll-driven']

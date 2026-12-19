@@ -2,7 +2,7 @@
 title: '被 AI 拷問過的計畫才敢寫 code：/grill me 在專案開發裡怎麼用'
 description: 'AI 寫 code 已經夠快了，真正的成本是「很快地做錯東西」。這篇記錄我怎麼把 /grill-me-codex 放進開發流程：Act 1 讓 Claude 一次一題把我問到底、把模糊需求逼成決策，Act 2 換一個模型（Codex）用唯讀身分對計畫發動攻擊，收斂後才動手。包含適用與不適用的場景、產出的兩份文件怎麼用、以及幾個我踩過的坑。'
 pubDate: 2026-08-14
-category: 'ai'
+category: ['ai']
 heroImage: '/blog/2026-08-14-grill-me-plan-hardening-workflow/cover.png'
 tags: ['AI 工作流', 'Claude Code', 'Codex', '專案管理', '技術決策', '前端筆記']
 ---

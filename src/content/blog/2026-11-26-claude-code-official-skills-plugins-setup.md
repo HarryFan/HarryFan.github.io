@@ -2,7 +2,7 @@
 title: '別再從空白畫面開始：把 Anthropic 官方的 Claude Code 技能包裝進自己電腦'
 description: 'Anthropic 把自己在用的技能包、職能外掛和範例專案都放在 GitHub 上。我挑了適合自己（Podcast 經營＋接案）的幾個，整理成一段可以直接貼進終端機的安裝指令，順便記下每個 repo 是什麼、哪些要裝、哪些只要下載參考。'
 pubDate: 2026-11-26
-category: 'ai'
+category: ['ai']
 heroImage: '/blog/2026-11-26-claude-code-official-skills-plugins-setup/cover.png'
 draft: false
 ---
