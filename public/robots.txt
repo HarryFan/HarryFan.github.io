@@ -1,0 +1,27 @@
+# 歡迎一般搜尋引擎與 AI 搜尋爬蟲來讀文章
+User-agent: *
+Allow: /
+
+# AI 搜尋與 AI 助理的爬蟲（明確放行，讓 ChatGPT、Claude、Perplexity、Gemini 能引用本站）
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://harryfan.github.io/sitemap-index.xml

@@ -27,7 +27,7 @@ const fmtDate = (d?: Date) => d ? new Date(d).toISOString().slice(0, 10) : undef
 const coverSrc = resolveHeroSrc(data.cover_image) ?? coverSvgDataUri(data.title);
 ---
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW">
 	<head>
 		<BaseHead title={data.seo_title} description={data.seo_description} image={data.cover_image} />
 		<StyleJsonLd

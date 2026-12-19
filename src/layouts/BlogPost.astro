@@ -5,20 +5,67 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import { coverSvgDataUri, resolveHeroSrc } from '../utils/contempoCover';
+import { CATEGORIES, SITE_TITLE } from '../consts';
 
-type Props = CollectionEntry<'blog'>['data'];
+type RelatedPost = { id: string; title: string; description: string; pubDate: Date };
+type Props = CollectionEntry<'blog'>['data'] & { related?: RelatedPost[] };
 
-const { title, description, pubDate, updatedDate, heroImage, heroVideo } = Astro.props;
+const { title, description, pubDate, updatedDate, heroImage, heroVideo, category, related = [] } = Astro.props;
+const sectionName = CATEGORIES[category];
+const siteUrl = new URL('/', Astro.site).href;
+const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 
 const heroSrc = resolveHeroSrc(heroImage);
 
 const coverSrc = heroSrc ?? coverSvgDataUri(title);
 
+// 結構化資料：讓 Google 和 AI 搜尋知道這是誰寫的、哪天寫的、屬於哪一類
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'BlogPosting',
+			headline: title,
+			description,
+			datePublished: pubDate.toISOString(),
+			dateModified: (updatedDate ?? pubDate).toISOString(),
+			inLanguage: 'zh-Hant-TW',
+			articleSection: sectionName,
+			...(heroSrc ? { image: new URL(heroSrc, Astro.site).href } : {}),
+			mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+			author: {
+				'@type': 'Person',
+				name: '范綱栓 Harry Fan',
+				url: siteUrl,
+				sameAs: ['https://github.com/HarryFan'],
+			},
+			publisher: { '@type': 'Person', name: '范綱栓 Harry Fan', url: siteUrl },
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{ '@type': 'ListItem', position: 1, name: SITE_TITLE, item: siteUrl },
+				{ '@type': 'ListItem', position: 2, name: sectionName, item: new URL(`/blog/category/${category}/`, Astro.site).href },
+				{ '@type': 'ListItem', position: 3, name: title, item: pageUrl },
+			],
+		},
+	],
+};
+
 ---
 
-<html lang="en">
+<html lang="zh-Hant-TW">
 	<head>
-		<BaseHead title={title} description={description} image={heroSrc} />
+		<BaseHead
+			title={title}
+			description={description}
+			image={heroSrc}
+			type="article"
+			publishedTime={pubDate}
+			modifiedTime={updatedDate}
+			section={sectionName}
+		/>
+		<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 		<style>
 			main {
 				width: calc(100% - 2rem);
@@ -107,6 +154,39 @@ const coverSrc = heroSrc ?? coverSvgDataUri(title);
 				opacity: 0.88;
 			}
 
+			.related {
+				margin-top: clamp(2.5rem, 6vw, 4rem);
+				padding-top: 1.5rem;
+				border-top: 4px solid var(--rule);
+			}
+
+			.related h2 {
+				margin: 0 0 1rem;
+				font-size: 1.4rem;
+			}
+
+			.related ul {
+				margin: 0;
+				padding: 0;
+				list-style: none;
+				display: grid;
+				gap: 1.2rem;
+			}
+
+			.related a {
+				font-weight: 700;
+				font-size: 1.1rem;
+			}
+
+			.related p {
+				margin: 0.3rem 0 0;
+				font-size: 0.95rem;
+				display: -webkit-box;
+				-webkit-line-clamp: 2;
+				-webkit-box-orient: vertical;
+				overflow: hidden;
+			}
+
 			@media (max-width: 720px) {
 				main {
 					width: calc(100% - 1.25rem);
@@ -138,7 +218,7 @@ const coverSrc = heroSrc ?? coverSvgDataUri(title);
 								height={510}
 							/>
 						) : (
-							<img width={1020} height={510} src={coverSrc} alt="" />
+							<img width={1020} height={510} src={coverSrc} alt={title} />
 						)
 					}
 				</div>
@@ -149,7 +229,7 @@ const coverSrc = heroSrc ?? coverSvgDataUri(title);
 							{
 								updatedDate && (
 									<div class="last-updated-on">
-										Last updated on <FormattedDate date={updatedDate} />
+										最後更新 <FormattedDate date={updatedDate} />
 									</div>
 								)
 							}
@@ -158,6 +238,20 @@ const coverSrc = heroSrc ?? coverSvgDataUri(title);
 						<hr />
 					</div>
 					<slot />
+					<div data-article-end aria-hidden="true"></div>
+					{related.length > 0 && (
+						<aside class="related" data-related-posts>
+							<h2>同一類的文章</h2>
+							<ul>
+								{related.map((p) => (
+									<li>
+										<a href={`/blog/${p.id}/`}>{p.title}</a>
+										<p>{p.description}</p>
+									</li>
+								))}
+							</ul>
+						</aside>
+					)}
 				</div>
 			</article>
 		</main>

@@ -8,17 +8,28 @@ export async function getStaticPaths() {
 	const posts = (await getCollection('blog')).filter(
 		(post) => import.meta.env.DEV || !post.data.draft
 	);
-	return posts.map((post) => ({
-		params: { slug: post.id },
-		props: post,
-	}));
+	const sorted = [...posts].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+	return posts.map((post) => {
+		// 文末推薦同分類最新 3 篇，讓讀者讀完有下一篇可以點，拉長停留時間
+		const related = sorted
+			.filter((p) => p.id !== post.id && p.data.category === post.data.category && !p.data.draft)
+			.slice(0, 3)
+			.map((p) => ({ id: p.id, title: p.data.title, description: p.data.description, pubDate: p.data.pubDate }));
+		return {
+			params: { slug: post.id },
+			props: { post, related },
+		};
+	});
 }
-type Props = CollectionEntry<'blog'>;
+type Props = {
+	post: CollectionEntry<'blog'>;
+	related: { id: string; title: string; description: string; pubDate: Date }[];
+};
 
-const post = Astro.props;
+const { post, related } = Astro.props;
 const { Content } = await render(post);
 ---
 
-<BlogPost {...post.data}>
+<BlogPost {...post.data} related={related}>
 	<Content />
 </BlogPost>
